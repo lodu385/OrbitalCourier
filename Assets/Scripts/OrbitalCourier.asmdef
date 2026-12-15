@@ -1,0 +1,5 @@
+{
+  "name": "OrbitalCourier",
+  "rootNamespace": "OrbitalCourier",
+  "references": ["Unity.InputSystem", "Unity.ugui", "Unity.XR.Management", "Unity.XR.OpenXR"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "OrbitalCourier.Tests",
+  "references": ["OrbitalCourier", "Unity.XR.Management", "Unity.InputSystem", "Unity.InputSystem.TestFramework", "Unity.XR.Oculus", "Unity.XR.OpenXR", "Unity.ugui"],
+  "includePlatforms": ["Editor"],
+  "allowUnsafeCode": true,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Flight.unity
+    guid: f7f38743dde7592fbb8a67d8b6d02d0c
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: f8bddd08edf3d1581b2fcfd102205dd5, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: f12faebc7b42047f2833e01f8ffe84ab, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 5e1ce1c098dd1652383f56ba5a652f5d, type: 2}
+  m_UseUCBPForAssetBundles: 0

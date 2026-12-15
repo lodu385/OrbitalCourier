@@ -1,0 +1,5 @@
+{
+  "name": "OrbitalCourier.Editor",
+  "references": ["OrbitalCourier", "Unity.XR.Management", "Unity.XR.Management.Editor", "Unity.XR.OpenXR", "Unity.XR.Oculus"],
+  "includePlatforms": ["Editor"]
+}
